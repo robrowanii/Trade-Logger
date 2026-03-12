@@ -1,0 +1,6 @@
+{
+    "daily_loss_limit": 750,
+    "max_risk_pct": 2,
+    "max_open_positions": 5,
+    "tilt_threshold": "3"
+}

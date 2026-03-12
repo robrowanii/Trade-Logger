@@ -1,0 +1,129 @@
+/* =========================================
+   THE MASTER THEME VAULT
+   ========================================= */
+
+/* --- 1. STAR TREK LCARS TACTICAL (Federation) --- */
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@400;600&display=swap');
+
+.theme-lcars { font-family: 'Antonio', sans-serif !important; }
+.theme-lcars .mantine-Text-root, .theme-lcars .mantine-Title-root, .theme-lcars .mantine-Button-root { font-family: 'Antonio', sans-serif !important; }
+
+.theme-lcars .mantine-Title-root {
+    color: #cc99cc !important;
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+}
+.theme-lcars .mantine-Button-root {
+    border-radius: 50px !important;
+    text-transform: uppercase !important;
+    font-weight: 600 !important;
+}
+.theme-lcars .mantine-Card-root {
+    border-top-left-radius: 30px !important;
+    border-left: 8px solid #ff9900 !important;
+    background-color: #000000 !important;
+}
+
+/* --- 2. KLINGON EMPIRE (Brutalist, Angled, Blood Red & Gold) --- */
+/* FIX: Standard text is now readable Arial. Impact is reserved for Titles/Buttons! */
+.theme-klingon { font-family: 'Arial', sans-serif !important; }
+
+.theme-klingon .mantine-Title-root, .theme-klingon .mantine-Button-root { 
+    font-family: 'Impact', 'Arial Black', sans-serif !important; 
+}
+
+.theme-klingon .mantine-Title-root {
+    color: #ff4d4d !important; /* Brighter red for readability */
+    text-transform: uppercase !important;
+    letter-spacing: 2px !important;
+    text-shadow: 1px 1px 0px #4d0000; /* Softer shadow so it doesn't blur */
+}
+
+/* Force standard text to be a crisp, highly readable off-white */
+.theme-klingon .mantine-Text-root, .theme-klingon .dash-spreadsheet {
+    color: #f2f2f2 !important; 
+}
+
+.theme-klingon .mantine-Card-root {
+    background-color: #1a0000 !important; /* Very dark red/black */
+    border-radius: 0px !important;
+    /* THE KLINGON DAGGER CUT: Physically slices the bottom right corner off */
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 30px) 100%, 0 100%);
+    border-top: 4px solid #ff3333 !important;
+    border-left: 10px solid #ccaa00 !important; /* Klingon Gold accent */
+}
+
+.theme-klingon .mantine-Button-root {
+    border-radius: 0px !important;
+    background-color: #ff3333 !important;
+    color: #ffffff !important; /* High contrast white text */
+    /* Slanted button edges */
+    clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); 
+    text-transform: uppercase !important;
+    font-weight: 500 !important;
+    letter-spacing: 1px !important;
+}
+
+/* --- 3. ROMULAN REPUBLIC (Sleek, Asymmetrical, Teal & Purple) --- */
+.theme-romulan { font-family: 'Trebuchet MS', sans-serif !important; }
+.theme-romulan .mantine-Text-root, .theme-romulan .mantine-Title-root, .theme-romulan .mantine-Button-root { font-family: 'Trebuchet MS', sans-serif !important; }
+
+.theme-romulan .mantine-Title-root {
+    color: #00ffcc !important; /* Warbird Teal */
+    letter-spacing: 2px !important;
+    font-weight: 300 !important;
+    text-shadow: 0 0 8px rgba(0, 255, 204, 0.4); /* Eerie glow */
+}
+.theme-romulan .mantine-Card-root {
+    background-color: #051a14 !important; /* Deep space green/black */
+    /* Asymmetrical curves (Rounded top-left/bottom-right, sharp top-right/bottom-left) */
+    border-radius: 40px 0px 40px 0px !important;
+    border-top: 2px solid #00ffcc !important;
+    border-bottom: 2px solid #663399 !important; /* Canonical purple accent */
+    box-shadow: inset 0 0 15px rgba(0, 255, 204, 0.05);
+}
+.theme-romulan .mantine-Button-root {
+    border-radius: 20px 0px 20px 0px !important; /* Matches the card asymmetry */
+    border: 1px solid #00ffcc !important;
+    background-color: transparent !important;
+    color: #00ffcc !important;
+    text-transform: uppercase !important;
+    transition: all 0.2s !important;
+}
+.theme-romulan .mantine-Button-root:hover {
+    background-color: #00ffcc !important;
+    color: #000 !important;
+    box-shadow: 0 0 10px #00ffcc !important;
+}
+
+/* --- 4. BLOOMBERG CLASSIC (Phosphor Amber Terminal) --- */
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+.theme-bloomberg { font-family: 'Courier New', Courier, monospace !important; }
+.theme-bloomberg .mantine-Text-root, .theme-bloomberg .mantine-Title-root, .theme-bloomberg .mantine-Button-root { font-family: 'Courier New', Courier, monospace !important; }
+
+.theme-bloomberg .mantine-Title-root {
+    color: #ffcc00 !important; /* Soft Amber/Yellow */
+    font-weight: bold !important;
+    border-bottom: 1px solid #ffcc00;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+.theme-bloomberg .mantine-Text-root {
+    color: #e6b800 !important; /* Slightly dimmer yellow for standard text */
+}
+.theme-bloomberg .mantine-Card-root {
+    border: 1px solid #332b00 !important; /* Dark amber border */
+    background-color: #000000 !important;
+    border-radius: 0px !important;
+}
+.theme-bloomberg .mantine-Button-root {
+    border-radius: 0px !important;
+    background-color: #ffcc00 !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    text-transform: uppercase !important;
+}
+.theme-bloomberg .dash-spreadsheet {
+    color: #ffcc00 !important;
+}
